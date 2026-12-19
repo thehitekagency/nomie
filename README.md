@@ -26,4 +26,4 @@ Nomie is an anti-doomscrolling AI wellness app that turns screen time into self-
 - 5M+ fidgets completed by users
 
 ---
-Project by [The Hitek Agency](https://thehitekagency.com): a Houston-based software development company..............
+Project by [The Hitek Agency](https://thehitekagency.com): a Houston-based software development company.
